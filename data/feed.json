@@ -1,4 +1,13 @@
 {
-  "updated": "2026-11-29T14:11:24.195Z",
-  "videos": []
+  "updated": "2026-11-30T16:51:07.525Z",
+  "videos": [
+    {
+      "id": "dXrRjcJ7G8Y",
+      "title": "Tesla is winding down Cybertruck production",
+      "url": "https://www.youtube.com/watch?v=dXrRjcJ7G8Y",
+      "thumb": "https://i.ytimg.com/vi/dXrRjcJ7G8Y/hqdefault.jpg",
+      "thumbHi": "https://i.ytimg.com/vi/dXrRjcJ7G8Y/maxresdefault.jpg",
+      "date": "2026-11-07T08:08:41+00:00"
+    }
+  ]
 }
